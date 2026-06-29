@@ -1,6 +1,10 @@
 <template>
   <div class="auth-page">
     <div class="auth-card card">
+      <div class="logo-wrap">
+        <img src="@/assets/logo.png" alt="Global Futsal Logo" class="logo-img" />
+      </div>
+
       <h1>⚽ Futsal Reservasi</h1>
       <p class="subtitle">Masuk ke akun Anda</p>
 
@@ -94,6 +98,19 @@ const handleLogin = async () => {
   width: 100%;
   max-width: 400px;
   padding: 36px;
+}
+
+.logo-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.logo-img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
 }
 
 .auth-card h1 {
